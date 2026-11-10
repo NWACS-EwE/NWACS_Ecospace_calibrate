@@ -1,0 +1,27 @@
+# machine paths (each user sets their own; never committed)
+config_paths.R
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+.Rapp.history
+
+# written by the scripts
+FG_names_standardized.csv
+cluster_workers.log
+redtide_mortality/
+
+# run output: Ecospace run folders and slim copies stay local (many GB) and
+# are written to <root.scratch>/<root.archive>, NOT into the repo. These globs
+# also catch anything heavy that lands inside ga_results/ by accident.
+ga_results/*/*/output/
+ga_results/*/*/plots/
+ga_results/*/*/*_wts_v*
+ga_results/*/*/LL_rescored*
+ga_results/*/*/inputs/
+
+# heavy ST driver layers never live in the repo; keep a stray copy out just in case
+*.asc
