@@ -78,9 +78,9 @@ settings <- list(styear           = 1985,
                  spatial.endyear  = 2023,
                  spatial.maps     = spatial.maps,
                  spatial.cv.weight = TRUE,
-                 expected_regions = 0,                    #VERIFY: whole grid only; add region ids if NWACS uses sub-regions
+                 expected_regions = 0,                    #VERIFY: add region ids if NWACS uses sub-regions
                  stanza.groups    = c(1,2,3, 4,5, 7,8, 9,10, 11,12),  #VERIFY: multi-stanza group numbers
-                 lead.stanza      = c(3, 5, 8, 10, 12))               #VERIFY: leading (plus-group) stanza of each
+                 lead.stanza      = c(2, 5, 8, 10, 12))               #VERIFY: leading (plus-group) stanza of each
 
 
 #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -103,17 +103,19 @@ cmd_base <- as.character(read.delim(ph$files$cmdbase, header=F, blank.lines.skip
 
 #machine paths in the cmd base come from config_paths.R. The output dir is
 #rewritten per run by R4EwE; root.scratch is just a default.
-#NWACS: the cmd base has NO <TIME_SERIES_FILE> tag (effort lives in the Ecosim
-#scenario in the database), so it is not in the list below.
+#NWACS: TIME_SERIES_FILE is the type-3 EFFORT FORCING file in data/ (file.effort.ts),
+#NOT the full reference file (that is obsts, read below for fitting). The cmd base must
+#have a <TIME_SERIES_FILE> line (any placeholder value); it is rewritten here per machine.
 cmd.paths <- c(EWE_MODEL_FILE      = file.model,
                SPATIAL_CONFIG_FILE = file.stconfig,
+               TIME_SERIES_FILE    = file.effort.ts,
                ECOSPACE_OUTPUT_DIR = root.scratch)
 for(tag in names(cmd.paths)){
   i <- startsWith(cmd_base, paste0("<", tag, ">"))
   if(sum(i) != 1) stop("cmd base must have exactly one <", tag, "> line")
   cmd_base[i] <- paste0("<", tag, ">, ", normalizePath(cmd.paths[[tag]], winslash="\\", mustWork=FALSE), ", System.String")
 }
-missing <- cmd.paths[c("EWE_MODEL_FILE","SPATIAL_CONFIG_FILE")]
+missing <- cmd.paths[c("EWE_MODEL_FILE","SPATIAL_CONFIG_FILE","TIME_SERIES_FILE")]
 missing <- missing[!file.exists(missing)]
 if(length(missing)) stop("not found (set in config_paths.R): ", paste(names(missing), missing, sep=" = ", collapse="; "))
 

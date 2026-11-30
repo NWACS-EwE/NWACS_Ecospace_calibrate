@@ -25,3 +25,6 @@ ga_results/*/*/inputs/
 
 # heavy ST driver layers never live in the repo; keep a stray copy out just in case
 *.asc
+
+# Access lock files (transient; present when the model DB is open in EwE/GUI)
+*.laccdb

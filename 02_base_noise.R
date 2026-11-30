@@ -1,8 +1,9 @@
 #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 # Base-run noise test + GUI/console check. Walkthrough: docs/walkthrough.md section 2.
-# NWACS: IBM movement is OFF in the cmd base, so run-to-run noise should be ~0.
-# This run then mainly confirms the console reproduces the GUI base LL; a near-zero
-# SD means the sensitivity cutoff and GA stop tolerance can be small.
+# NWACS: IBM movement is OFF in the cmd base, so runs are deterministic (noise ~0) and the
+# noise measurement is SKIPPED in this workflow (min.dLL / GA stop tolerance set small in 04).
+# This script is kept only as an optional GUI-vs-console check: it confirms the console
+# reproduces the saved GUI base LL. Run it once if you want that check; it is not required.
 #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 rm(list=ls()); graphics.off(); try(rm(.SavedPlots), silent=TRUE); gc(); try(windows(record=T), silent=TRUE)
 source("01_setup.R")

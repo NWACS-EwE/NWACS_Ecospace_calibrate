@@ -33,6 +33,9 @@ file.console <- "C:/Program Files/EcoSpace Console 1.4.3.1 64-bit/EwEClientConso
 file.model   <- file.path(getwd(), "data", "NWACS MICE v3.3 67019.eweaccdb")  # EwE model database
 # NB the console writes to the model database on every run. If you want data/ to
 # stay byte-identical to the repo version, point file.model at a working copy.
+# effort forcing timeseries the console loads (<TIME_SERIES_FILE>); type-3 series only.
+# The FULL reference file (obsts, read for fitting) stays in ga_results/<phase>/inputs/.
+file.effort.ts <- file.path(getwd(), "data", "ts1_1985_2023_type3_ecospace_effort forcing.csv")
 
 ## spatial-temporal drivers (HEAVY; stay on OneDrive, referenced only) ----
 # The Ecospace scenario reads the monthly .asc driver grids through this ST config

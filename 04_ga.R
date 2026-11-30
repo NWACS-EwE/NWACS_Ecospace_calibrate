@@ -23,13 +23,14 @@ ga.popSize <- NULL     #NULL = 5 x number of parameter groups (full run)
 ga.resume  <- NULL     #NULL = fresh. To continue a run that died: the last completed gen; same label.
 ga.n_gen   <- 10       #hard cap (small for a laptop test; 30 for a full run)
 #stopping rule (fn.GA): tol = stop.rtol x |best LL|. From stop.min_gen on, stop when the best LL
-#improves < tol over stop.patience gens. VERIFY: set rtol so tol is ~1-2 noise SD at the expected
-#best LL (measure noise in 02/03 first). With IBM off the NWACS noise SD is small.
-ga.stop    <- list(rtol = 0.005, patience = 3, min_gen = 5)
+#improves < tol over stop.patience gens. NWACS: IBM is OFF so runs are deterministic (noise ~0);
+#there is no noise floor to set these from, so both thresholds are kept very small (rtol just a
+#tight convergence guard). The noise measurement step (02) is skipped.
+ga.stop    <- list(rtol = 5e-4, patience = 3, min_gen = 5)
 ga.note    <- "NWACS MICE phase1 exploratory GA"
 plot.initpop <- TRUE   #plot the initial population against its bounds before launching
-min.dLL.rel  <- 0.004  #drop sensitivity parameters with |dLL| < min.dLL.rel x sensitivity base LL.
-                       #VERIFY: set to ~2 x the measured base-replicate SD / base LL (from 02/03).
+min.dLL.rel  <- 1e-4   #drop sensitivity parameters with |dLL| < min.dLL.rel x sensitivity base LL.
+                       #IBM off -> no noise floor; keep any parameter with a real effect (top-N still caps count).
 paths.ga <- fn.calib_paths(ph, ga.label)
 
 ##parameters to search----

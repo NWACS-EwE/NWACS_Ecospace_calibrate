@@ -1,0 +1,20 @@
+,"Group name","F.striped bass (t/km^2/year)","F.menhaden (t/km^2/year)","F.spiny dogfish (t/km^2/year)","F.bluefish (t/km^2/year)","F.weakfish (t/km^2/year)","F.herring (t/km^2/year)","TotalCatch (t/km^2/year)"
+1,"striped bass 0",0.000,,,,,,0.000
+2,"striped bass 2-5",0.002,,,,,,0.002
+3,"striped bass 6+",0.000,,,,,,0.000
+4,"menhaden juv",,0.011,,,,,0.011
+5,"menhaden adult",,0.788,,,,,0.788
+6,"spiny dogfish",,,0.054,,,,0.054
+7,"bluefish juv",,,,0.002,,,0.002
+8,"bluefish adult",,,,0.116,,,0.116
+9,"weakfish juv",,,,,0.001,,0.001
+10,"weakfish adult",,,,,0.024,,0.024
+11,"Atlantic herring 0-1",,,,,,0.009,0.009
+12,"Atlantic herring 2+",,,,,,0.130,0.130
+13,anchovies,,,,,,,0.000
+14,"benthic inverts",,,,,,,0.000
+15,zooplankton,,,,,,,0.000
+16,phytoplankton,,,,,,,0.000
+17,Detritus,,,,,,,0.000
+,"Total catch",0.002,0.799,0.054,0.118,0.025,0.139,1.138
+,"Trophic level",3.518,2.880,3.500,3.847,3.616,3.291,3.078

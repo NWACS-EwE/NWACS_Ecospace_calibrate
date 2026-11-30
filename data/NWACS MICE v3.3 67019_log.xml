@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <Platform>Microsoft Windows NT 10.0.26100.0</Platform>
+  <Is64BitOS>True</Is64BitOS>
+  <ModelName>NWACS MICE v3.3 67019</ModelName>
+  <Created>1:26:37 PM Monday, November 30, 2026</Created>
+<Session_Started
+  Date="1:26:37 PM Monday, November 30, 2026">
+  <Model>NWACS MICE v3.3 67019</Model>
+  <LogFile>C:\Users\dchagaris\Github\NWACS-EwE\NWACS_Ecospace_calibrate\data\NWACS MICE v3.3 67019_log.xml</LogFile>
+  <Is64BitExe>True</Is64BitExe>
+  <CultureOS>English (United States)</CultureOS>
+  <CultureUI>English (United States)</CultureUI>
+  <DecimalSeparator>.</DecimalSeparator>
+</Session_Started>
+<Information_Message
+  Date="1:26:37 PM Monday, November 30, 2026">
+  <Message>Ecopath model 'C:\Users\dchagaris\Github\NWACS-EwE\NWACS_Ecospace_calibrate\data\NWACS MICE v3.3 67019.eweaccdb' loaded.</Message>
+  <Message_Type>DataAddedOrRemoved</Message_Type>
+  <Message_Source>Ecopath</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Warning_Message
+  Date="1:34:10 PM Monday, November 30, 2026">
+  <Message>Your model is NOT mass-balanced!
+Computed Ecotrophic Efficiencies (EE) invalid for one or more group(s).</Message>
+  <Message_Type>EE</Message_Type>
+  <Message_Source>Ecopath</Message_Source>
+  <Message_DataType>EcoPathGroupOutput</Message_DataType>
+</Warning_Message>
+<Warning_Message
+  Date="1:34:10 PM Monday, November 30, 2026">
+  <Message>Your model is NOT mass-balanced!
+Computed Ecotrophic Efficiencies (EE) invalid for one or more group(s).</Message>
+  <Message_Type>EE</Message_Type>
+  <Message_Source>Ecopath</Message_Source>
+  <Message_DataType>EcoPathGroupOutput</Message_DataType>
+</Warning_Message>
+<Information_Message
+  Date="1:34:14 PM Monday, November 30, 2026">
+  <Message>Ecopath run completed.</Message>
+  <Message_Type>Any</Message_Type>
+  <Message_Source>Ecopath</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Log_Message
+  Date="1:34:14 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="1:34:14 PM Monday, November 30, 2026">
+  <Message>Ecotracer scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="1:34:14 PM Monday, November 30, 2026">
+  <Message>Ecosim scenario closed</Message>
+</Log_Message>
+<Information_Message
+  Date="1:34:14 PM Monday, November 30, 2026">
+  <Message>Ecosim scenario 'sim01_base ecospace' loaded.</Message>
+  <Message_Type>DataAddedOrRemoved</Message_Type>
+  <Message_Source>Ecosim</Message_Source>
+  <Message_DataType>EcoSimScenario</Message_DataType>
+</Information_Message>
+<Information_Message
+  Date="1:34:19 PM Monday, November 30, 2026">
+  <Message>Time Series dataset 'ts1_1985_2023_annual_effort forcing' loaded.</Message>
+  <Message_Type>DataAddedOrRemoved</Message_Type>
+  <Message_Source>TimeSeries</Message_Source>
+  <Message_DataType>TimeSeriesDataset</Message_DataType>
+</Information_Message>
+<Log_Message
+  Date="1:34:27 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario closed</Message>
+</Log_Message>
+<Information_Message
+  Date="1:34:28 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario 'sp01_30min_res' loaded.</Message>
+  <Message_Type>DataAddedOrRemoved</Message_Type>
+  <Message_Source>Ecospace</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Entry>
+  <Formcannotberesolved>frmEwE6 cmdNavigate OnInvoke</Formcannotberesolved>
+</Entry>
+<Entry>
+  <Formcannotberesolved>frmEwE6 cmdNavigate OnInvoke</Formcannotberesolved>
+</Entry>
+<Log_Message
+  Date="1:34:38 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario closed</Message>
+</Log_Message>
+<Information_Message
+  Date="1:34:38 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario 'sp02_15min_res' loaded.</Message>
+  <Message_Type>DataAddedOrRemoved</Message_Type>
+  <Message_Source>Ecospace</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Information_Message
+  Date="1:35:03 PM Monday, November 30, 2026">
+  <Message>File C:\Users\dchagaris\OneDrive - University of Florida\Atlantic menhaden\NWACS-MICE\Ecospace\maps\NWACS Ecospace summary regions 52x70.asc read successfully into layer Regions</Message>
+  <Message_Type>DataImport</Message_Type>
+  <Message_Source>External</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Entry>
+  <Formcannotberesolved>frmEwE6 cmdNavigate OnInvoke</Formcannotberesolved>
+</Entry>
+<Entry>
+  <Formcannotberesolved>frmEwE6 cmdNavigate OnInvoke</Formcannotberesolved>
+</Entry>
+<Entry>
+  <Formcannotberesolved>frmEwE6 cmdNavigate OnInvoke</Formcannotberesolved>
+</Entry>
+<Information_Message
+  Date="1:57:17 PM Monday, November 30, 2026">
+  <Message>Catch saved to 'C:\Users\dchagaris\Github\NWACS-EwE\NWACS_Ecospace_calibrate\ga_results\phase1\inputs\NWACS MICE v3.3-Catch.csv'.</Message>
+  <Message_Type>DataExport</Message_Type>
+  <Message_Source>External</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Information_Message
+  Date="1:57:20 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario 'sp02_15min_res' has been saved.</Message>
+  <Message_Type>DataModified</Message_Type>
+  <Message_Source>Ecospace</Message_Source>
+  <Message_DataType>NotSet</Message_DataType>
+</Information_Message>
+<Log_Message
+  Date="2:00:05 PM Monday, November 30, 2026">
+  <Message>Create DB: selected ACCDB format</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Ecotracer scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Ecospace scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Ecotracer scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Ecosim scenario closed</Message>
+</Log_Message>
+<Log_Message
+  Date="2:29:56 PM Monday, November 30, 2026">
+  <Message>Model closed</Message>
+</Log_Message>
+</doc>

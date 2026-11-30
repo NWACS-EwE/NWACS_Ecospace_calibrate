@@ -11,7 +11,7 @@ print(getwd())
 do.predprey  <- TRUE
 do.dispersal <- TRUE
 do.fleetdyn  <- TRUE
-do.envpref   <- FALSE   #NWACS: turn on once the response-file schema / shape codes are confirmed (see 01_setup.R, NWACS_adapting_notes.md)
+do.envpref   <- TRUE   
 
 ##vulnerability test values----
 vul.min      <- 1.01    #low test value
@@ -19,7 +19,7 @@ vul.max.mult <- 1000    #high test value = vul.max.mult x base vul
 vul.by       <- "pair"  #"pair": one vul per predator-prey pair; "pred": one per predator
 
 ##base replicates----
-n.base.reps  <- 5       #extra base runs to measure noise (IBM off -> small); 0 = none
+n.base.reps  <- 0       #IBM off -> deterministic, no noise to measure; 0 = none (the base_noise SD will be NA, ignore it)
 
 ##compute----
 workers      <- 4       #parallel console runs; laptop test value. Bump to ~24 on the Titan.
